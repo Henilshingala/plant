@@ -16,7 +16,7 @@ if (!isset($_SESSION)) {
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="/mp/assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
     <!-- Animations CSS -->
     <link rel="stylesheet" href="assets/css/animations.css">
 </head>
@@ -36,11 +36,11 @@ if (!isset($_SESSION)) {
                         <a class="nav-link" href="index.php">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link" href="/mp/products.php">Products</a>
+                        <a class="nav-link" href="products.php">Products</a>
                     </li>
                     <?php if (isLoggedIn()): ?>
                         <li class="nav-item">
-                            <a class="nav-link" href="/mp/cart.php">
+                            <a class="nav-link" href="cart.php">
                                 <i class="fas fa-shopping-cart"></i> Cart
                                 <?php if (isset($_SESSION['cart']) && count($_SESSION['cart']) > 0): ?>
                                     <span class="badge bg-success"><?php echo count($_SESSION['cart']); ?></span>
@@ -48,7 +48,7 @@ if (!isset($_SESSION)) {
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="/mp/orders.php">
+                            <a class="nav-link" href="orders.php">
                                 <i class="fas fa-box"></i> Orders
                             </a>
                         </li>
@@ -57,23 +57,23 @@ if (!isset($_SESSION)) {
                 <ul class="navbar-nav">
                     <?php if (isLoggedIn()): ?>
                         <li class="nav-item">
-                            <a class="nav-link" href="/mp/profile.php">
+                            <a class="nav-link" href="profile.php">
                                 <i class="fas fa-user"></i> Profile
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="/mp/logout.php">
+                            <a class="nav-link" href="logout.php">
                                 <i class="fas fa-sign-out-alt"></i> Logout
                             </a>
                         </li>
                     <?php else: ?>
                         <li class="nav-item">
-                            <a class="nav-link" href="/mp/login.php">
+                            <a class="nav-link" href="login.php">
                                 <i class="fas fa-sign-in-alt"></i> Login
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="/mp/register.php">
+                            <a class="nav-link" href="register.php">
                                 <i class="fas fa-user-plus"></i> Register
                             </a>
                         </li>

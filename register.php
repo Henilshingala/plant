@@ -56,7 +56,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                     <div class="alert alert-success"><?php echo $success; ?></div>
                 <?php endif; ?>
 
-                <form method="POST" action="" onsubmit="return validateForm('registerForm')">
+                <form id="registerForm" method="POST" action="" onsubmit="return validateForm('registerForm')">
                     <div class="row">
                         <div class="col-md-6 mb-3">
                             <label for="username" class="form-label">Username</label>

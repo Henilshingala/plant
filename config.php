@@ -1,11 +1,13 @@
 <?php
 // Database configuration
-$host = 'sql100.infinityfree.com';
-$username = 'if0_38602234';
-$password = 'Future404';
-$database = 'if0_38602234_plant';
+$host = '127.0.0.1';
+$username = 'root';
+$password = '';
+$database = 'plant_shop';
 
 // Create connection
+// Restore classic mysqli behavior (return false instead of throwing on PHP 8.1+)
+mysqli_report(MYSQLI_REPORT_OFF);
 $conn = new mysqli($host, $username, $password, $database);
 
 // Check connection

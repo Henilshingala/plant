@@ -41,7 +41,7 @@ require_once 'includes/header.php';
                     <div class="alert alert-danger"><?php echo $error; ?></div>
                 <?php endif; ?>
 
-                <form method="POST" action="" onsubmit="return validateForm('loginForm')">
+                <form id="loginForm" method="POST" action="" onsubmit="return validateForm('loginForm')">
                     <div class="mb-3">
                         <label for="email" class="form-label">Email address</label>
                         <input type="email" class="form-control" id="email" name="email" required>
