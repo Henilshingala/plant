@@ -610,3 +610,7 @@ body { opacity: 1; }
     .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
     .animate-in { animation: none !important; }
 }
+
+/* team member images — rounded (not square) */
+.team-image-wrapper { position: relative; width: 100%; padding-top: 75%; overflow: hidden; border-radius: var(--ps-radius) var(--ps-radius) 0 0; }
+.team-image-wrapper img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
