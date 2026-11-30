@@ -214,4 +214,34 @@ function validatePrice($price) {
 function validateQuantity($quantity) {
     return is_numeric($quantity) && $quantity > 0;
 }
+
+// Resolve a product's image URL from images.json (edit the JSON -> site updates).
+// Matches by product name (case-insensitive); category optional; $fallback used if not found.
+function product_image($name, $category = null, $fallback = '') {
+    static $map = null;
+    if ($map === null) {
+        $map = [];
+        $file = __DIR__ . '/images.json';
+        if (is_file($file)) {
+            $data = json_decode(file_get_contents($file), true);
+            if (is_array($data)) {
+                foreach ($data as $row) {
+                    if (empty($row['name']) || empty($row['image_url'])) continue;
+                    $key = strtolower(trim($row['name']));
+                    $map[$key] = $row['image_url'];
+                    if (!empty($row['category'])) {
+                        $map[strtolower(trim($row['category'])) . '|' . $key] = $row['image_url'];
+                    }
+                }
+            }
+        }
+    }
+    $k = strtolower(trim((string)$name));
+    if ($category !== null && $category !== '') {
+        $ck = strtolower(trim((string)$category)) . '|' . $k;
+        if (isset($map[$ck])) return $map[$ck];
+    }
+    if (isset($map[$k])) return $map[$k];
+    return $fallback;
+}
 ?> 

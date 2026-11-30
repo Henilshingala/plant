@@ -63,7 +63,7 @@ require_once 'includes/header.php';
                                     <tr>
                                         <td>
                                             <div class="d-flex align-items-center">
-                                                <img src="assets/images/products/<?php echo $item['image']; ?>" 
+                                                <img src="<?php echo htmlspecialchars(product_image($item['name'], null, $item['image'] ?? ''), ENT_QUOTES); ?>" 
                                                      alt="<?php echo $item['name']; ?>" 
                                                      class="img-fluid me-3" 
                                                      style="max-width: 80px; height: auto;">

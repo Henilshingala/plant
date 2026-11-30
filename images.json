@@ -1,0 +1,352 @@
+[
+  {
+    "name": "Snake Plant",
+    "category": "Indoor Plants",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Snake_Plant_%28Sansevieria_trifasciata_%27Laurentii%27%29.jpg/3840px-Snake_Plant_%28Sansevieria_trifasciata_%27Laurentii%27%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "Peace Lily",
+    "category": "Indoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Spathiphyllum_cochlearispathum_RTBG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Spider Plant",
+    "category": "Indoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Hierbabuena_0611_Revised.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "ZZ Plant",
+    "category": "Indoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Zamioculcas_zamiifolia_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Pothos",
+    "category": "Indoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Money_Plant_%28Epipremnum_aureum%29_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Rubber Plant",
+    "category": "Indoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ficus_elastica_leaves_02.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Monstera",
+    "category": "Indoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Monstera_deliciosa2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Fiddle Leaf Fig",
+    "category": "Indoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Starr_031108-0130_Ficus_lyrata.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Philodendron",
+    "category": "Indoor Plants",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Philodendron_giganteum_-_Laeken_Royal_Greenhouses_-_Royal_Castle_of_Laeken_-_Brussels%2C_Belgium_-_DSC07236.jpg/3840px-Philodendron_giganteum_-_Laeken_Royal_Greenhouses_-_Royal_Castle_of_Laeken_-_Brussels%2C_Belgium_-_DSC07236.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "Dracaena",
+    "category": "Indoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Dracaena_fragrans_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Rose Bush",
+    "category": "Outdoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Rosa_rubiginosa_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Lavender",
+    "category": "Outdoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Single_lavender_flower02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Japanese Maple",
+    "category": "Outdoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Acer_palmatum0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Hosta",
+    "category": "Outdoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Hosta_Bressingham_Blue.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Daylily",
+    "category": "Outdoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Hemerocallis_lilioasphodelus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Boxwood",
+    "category": "Outdoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Buxus_sempervirens.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Hydrangea",
+    "category": "Outdoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Hydrangea_arborescens_139866012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Coneflower",
+    "category": "Outdoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/EchinaceaPurpureaMaxima1a.UME.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Ornamental Grass",
+    "category": "Outdoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ornamental_Grass_%283052146417%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Evergreen Shrub",
+    "category": "Outdoor Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Cytisus_scoparius2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "name": "Aloe Vera",
+    "category": "Succulents",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Aloe_vera_flower_inset.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Jade Plant",
+    "category": "Succulents",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Crassula_ovata_700.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Echeveria",
+    "category": "Succulents",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Echeveria_elegans_-_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Sedum",
+    "category": "Succulents",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sedum_acre_single_-_Niitv%C3%A4lja.jpg/3840px-Sedum_acre_single_-_Niitv%C3%A4lja.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "Haworthia",
+    "category": "Succulents",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Haworthia_cymbiformis_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Kalanchoe",
+    "category": "Succulents",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Kalanchoe.blossfeldiana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Crassula",
+    "category": "Succulents",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Crassula_capitella_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Sempervivum",
+    "category": "Succulents",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Sempervirum_tectorum1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Agave",
+    "category": "Succulents",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Agave_americana_R01.jpg/3840px-Agave_americana_R01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "String of Pearls",
+    "category": "Succulents",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Senecio_rowleyanus_leaves.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Orchid",
+    "category": "Flowering Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Plant_Orchid_Cymbidium_aloifolium_P1110661_05_-_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Gerbera Daisy",
+    "category": "Flowering Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Unidentified_Gerbera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "African Violet",
+    "category": "Flowering Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Streptocarpus_ionanthus_%28as_Saintpaulia_ionantha%29_-_Curtis%27_121_%28Ser._3_no._51%29_pl._7408_%281895%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Marigold",
+    "category": "Flowering Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Tagetes_erecta_chendumalli_chedi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Petunia",
+    "category": "Flowering Plants",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pet%C3%BAnia_%28do_tupi_petyma%2C_%27tabaco%27%29.jpg/1920px-Pet%C3%BAnia_%28do_tupi_petyma%2C_%27tabaco%27%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "Chrysanthemum",
+    "category": "Flowering Plants",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Chrysanthemumclose.jpg/3840px-Chrysanthemumclose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "Carnation",
+    "category": "Flowering Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/W_carnation4051.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Begonia",
+    "category": "Flowering Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Begonia_obliqua00.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Impatiens",
+    "category": "Flowering Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Impatiens_scapiflora.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Pansy",
+    "category": "Flowering Plants",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/PansyScan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Barrel Cactus",
+    "category": "Cacti",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ferocactus_glaucescens_Prg1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Prickly Pear",
+    "category": "Cacti",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Opuntia_littoralis_var_vaseyi_4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Christmas Cactus",
+    "category": "Cacti",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Cactus_de_no%C3%ABl_rev.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Golden Barrel",
+    "category": "Cacti",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Echinocactus_grusonii_%28aka%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Fishhook Cactus",
+    "category": "Cacti",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Ferocactus_wislizeni_flower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Pincushion Cactus",
+    "category": "Cacti",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mammillaria_tayloriorum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Bunny Ear Cactus",
+    "category": "Cacti",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Opuntia_microdasys_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Old Man Cactus",
+    "category": "Cacti",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Cephalocereus_senilis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Moon Cactus",
+    "category": "Cacti",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Gymnocalycium_mihanovichii_16.JPG/3840px-Gymnocalycium_mihanovichii_16.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "Torch Cactus",
+    "category": "Cacti",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Echinopsis_oxygona_%283535885623%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Basil",
+    "category": "Herbs",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ocimum_basilicum_8zz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Mint",
+    "category": "Herbs",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Mentha_spicata-IMG_6186.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Rosemary",
+    "category": "Herbs",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Rosemary_in_bloom.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Thyme",
+    "category": "Herbs",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Thyme-Bundle.jpg/3840px-Thyme-Bundle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "Parsley",
+    "category": "Herbs",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Petroselinum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Cilantro",
+    "category": "Herbs",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Oregano",
+    "category": "Herbs",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Origanum_vulgare_-_harilik_pune.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Sage",
+    "category": "Herbs",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%28MHNT%29_Salvia_officinalis_flowers.jpg/3840px-%28MHNT%29_Salvia_officinalis_flowers.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "name": "Chives",
+    "category": "Herbs",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Allium_schoenoprasum_-_Bombus_lapidarius_-_Tootsi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Lemon Balm",
+    "category": "Herbs",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lemon_balm_plant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "Juniper Bonsai",
+    "category": "Bonsai",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Jun_chin_shoot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "name": "Ficus Bonsai",
+    "category": "Bonsai",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/FicrubAlamoana_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "name": "Jade Bonsai",
+    "category": "Bonsai",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/BBG_-_Carissa_macrocarpa_var._Horizontalis_-_Cascade_by_Frank_Okamura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "name": "Maple Bonsai",
+    "category": "Bonsai",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Trident_Maple_bonsai_202%2C_October_10%2C_2008.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "name": "Pine Bonsai",
+    "category": "Bonsai",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Bonsai_United_States_National_Arboretum_7.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "name": "Elm Bonsai",
+    "category": "Bonsai",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Bonsai%2C_Kenshin_Toge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "name": "Cedar Bonsai",
+    "category": "Bonsai",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/View_from_the_Barouk_Forest_1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "name": "Bougainvillea Bonsai",
+    "category": "Bonsai",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Bougainvillea_closeup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "name": "Azalea Bonsai",
+    "category": "Bonsai",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Rhododendron_indicum1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  },
+  {
+    "name": "Ginkgo Bonsai",
+    "category": "Bonsai",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/GINKGOBAUM-2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+  }
+]
