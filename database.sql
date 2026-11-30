@@ -11,6 +11,9 @@ CREATE TABLE users (
     full_name VARCHAR(100),
     address TEXT,
     phone VARCHAR(20),
+    city VARCHAR(100),
+    state VARCHAR(100),
+    zip_code VARCHAR(20),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     INDEX idx_email (email),
     INDEX idx_username (username)
@@ -22,6 +25,7 @@ CREATE TABLE categories (
     name VARCHAR(50) NOT NULL,
     description TEXT,
     image_url VARCHAR(255),
+    image VARCHAR(255),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     INDEX idx_name (name)
 );
@@ -35,6 +39,7 @@ CREATE TABLE products (
     price DECIMAL(10,2) NOT NULL,
     stock INT NOT NULL,
     image_url VARCHAR(255),
+    image VARCHAR(255),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
     FOREIGN KEY (category_id) REFERENCES categories(id) ON DELETE SET NULL,
@@ -54,6 +59,9 @@ CREATE TABLE orders (
     payment_status ENUM('pending', 'completed', 'failed') DEFAULT 'pending',
     payment_method VARCHAR(50),
     tracking_number VARCHAR(100),
+    razorpay_order_id VARCHAR(255),
+    razorpay_payment_id VARCHAR(255),
+    razorpay_signature VARCHAR(255),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
     FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE SET NULL,
