@@ -12,9 +12,9 @@ $user_id = $_SESSION['user_id'];
 $razorpay = new RazorpayHelper();
 
 // Get payment details
-$razorpay_payment_id = $_GET['razorpay_payment_id'];
-$razorpay_order_id = $_GET['razorpay_order_id'];
-$razorpay_signature = $_GET['razorpay_signature'];
+$razorpay_payment_id = $_GET['razorpay_payment_id'] ?? '';
+$razorpay_order_id = $_GET['razorpay_order_id'] ?? '';
+$razorpay_signature = $_GET['razorpay_signature'] ?? '';
 
 // Verify payment
 if ($razorpay->verifyPayment($razorpay_payment_id, $razorpay_order_id, $razorpay_signature)) {
