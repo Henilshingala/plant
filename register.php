@@ -20,17 +20,17 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         // Check if email already exists
         $check_query = "SELECT id FROM users WHERE email = '$email'";
         $check_result = $conn->query($check_query);
-        
-        if ($check_result->num_rows > 0) {
+
+        if ($check_result && $check_result->num_rows > 0) {
             $error = "Email already registered";
         } else {
             // Hash password
             $hashed_password = password_hash($password, PASSWORD_DEFAULT);
-            
+
             // Insert new user
-            $query = "INSERT INTO users (username, email, password, full_name, phone, address) 
+            $query = "INSERT INTO users (username, email, password, full_name, phone, address)
                      VALUES ('$username', '$email', '$hashed_password', '$full_name', '$phone', '$address')";
-            
+
             if ($conn->query($query)) {
                 $success = "Registration successful! Please login.";
             } else {
@@ -42,60 +42,61 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 ?>
 
 <div class="row justify-content-center">
-    <div class="col-md-8">
-        <div class="card">
-            <div class="card-header">
-                <h3 class="text-center">Register</h3>
+    <div class="col-md-9 col-lg-8 reveal reveal--scale">
+        <div class="card form-card">
+            <div class="card-header bg-success text-white text-center" style="border-radius:var(--ps-radius) var(--ps-radius) 0 0;">
+                <span class="eyebrow pill"><i class="fas fa-user-plus"></i> Join us</span>
+                <h3 class="mt-2 mb-0 text-white">Register</h3>
             </div>
-            <div class="card-body">
+            <div class="card-body p-4">
                 <?php if ($error): ?>
-                    <div class="alert alert-danger"><?php echo $error; ?></div>
+                    <div class="alert alert-danger rounded-3"><i class="fas fa-circle-exclamation me-1"></i><?php echo htmlspecialchars($error); ?></div>
                 <?php endif; ?>
-                
+
                 <?php if ($success): ?>
-                    <div class="alert alert-success"><?php echo $success; ?></div>
+                    <div class="alert alert-success rounded-3"><i class="fas fa-circle-check me-1"></i><?php echo htmlspecialchars($success); ?></div>
                 <?php endif; ?>
 
-                <form id="registerForm" method="POST" action="" onsubmit="return validateForm('registerForm')">
-                    <div class="row">
-                        <div class="col-md-6 mb-3">
+                <form id="registerForm" method="POST" action="" onsubmit="return validateForm('registerForm')" novalidate>
+                    <div class="row g-3">
+                        <div class="col-md-6">
                             <label for="username" class="form-label">Username</label>
-                            <input type="text" class="form-control" id="username" name="username" required>
+                            <input type="text" class="form-control rounded-pill" id="username" name="username" required>
                         </div>
-                        <div class="col-md-6 mb-3">
+                        <div class="col-md-6">
                             <label for="email" class="form-label">Email address</label>
-                            <input type="email" class="form-control" id="email" name="email" required>
+                            <input type="email" class="form-control rounded-pill" id="email" name="email" required>
                         </div>
                     </div>
 
-                    <div class="row">
-                        <div class="col-md-6 mb-3">
+                    <div class="row g-3 mt-1">
+                        <div class="col-md-6">
                             <label for="password" class="form-label">Password</label>
-                            <input type="password" class="form-control" id="password" name="password" required>
+                            <input type="password" class="form-control rounded-pill" id="password" name="password" required>
                         </div>
-                        <div class="col-md-6 mb-3">
+                        <div class="col-md-6">
                             <label for="confirm_password" class="form-label">Confirm Password</label>
-                            <input type="password" class="form-control" id="confirm_password" name="confirm_password" required>
+                            <input type="password" class="form-control rounded-pill" id="confirm_password" name="confirm_password" required>
                         </div>
                     </div>
 
-                    <div class="mb-3">
+                    <div class="mt-3">
                         <label for="full_name" class="form-label">Full Name</label>
-                        <input type="text" class="form-control" id="full_name" name="full_name" required>
+                        <input type="text" class="form-control rounded-pill" id="full_name" name="full_name" required>
                     </div>
 
-                    <div class="mb-3">
+                    <div class="mt-3">
                         <label for="phone" class="form-label">Phone Number</label>
-                        <input type="tel" class="form-control" id="phone" name="phone" required>
+                        <input type="tel" class="form-control rounded-pill" id="phone" name="phone" required>
                     </div>
 
-                    <div class="mb-3">
+                    <div class="mt-3">
                         <label for="address" class="form-label">Address</label>
-                        <textarea class="form-control" id="address" name="address" rows="3" required></textarea>
+                        <textarea class="form-control rounded-3" id="address" name="address" rows="3" required></textarea>
                     </div>
 
-                    <div class="d-grid">
-                        <button type="submit" class="btn btn-success">Register</button>
+                    <div class="d-grid mt-4">
+                        <button type="submit" class="btn btn-success btn-lg rounded-pill"><i class="fas fa-user-plus me-1"></i> Register</button>
                     </div>
                 </form>
                 <div class="text-center mt-3">
@@ -106,4 +107,4 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     </div>
 </div>
 
-<?php require_once 'includes/footer.php'; ?> 
+<?php require_once 'includes/footer.php'; ?>
