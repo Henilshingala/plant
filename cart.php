@@ -73,7 +73,7 @@ if ($result) {
                         <tr>
                             <td>
                                 <div class="d-flex align-items-center">
-                                    <img src="<?php echo htmlspecialchars(product_image($item['name'], null, $item['image'] ?? ''), ENT_QUOTES); ?>" 
+                                    <img src="<?php echo htmlspecialchars(product_image($item['name'], null, $item['image'] ?? ''), ENT_QUOTES); ?>" decoding="async" 
                                          alt="<?php echo $item['name']; ?>" 
                                          class="img-thumbnail me-3" 
                                          style="width: 80px; height: 80px; object-fit: cover;">

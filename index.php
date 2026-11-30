@@ -50,7 +50,7 @@ while ($row = $result->fetch_assoc()) {
             <div class="col-md-4 mb-4">
                 <div class="card product-card h-100">
                     <div class="badge bg-success position-absolute top-0 end-0 m-2">Featured</div>
-                    <img src="<?php echo htmlspecialchars(product_image($product['name'], null, $product['image'] ?? ''), ENT_QUOTES); ?>" 
+                    <img src="<?php echo htmlspecialchars(product_image($product['name'], null, $product['image'] ?? ''), ENT_QUOTES); ?>" decoding="async" 
                          class="card-img-top product-image" 
                          alt="<?php echo $product['name']; ?>">
                     <div class="card-body">

@@ -19,6 +19,28 @@ if (!isset($_SESSION)) {
     <link rel="stylesheet" href="assets/css/style.css">
     <!-- Animations CSS -->
     <link rel="stylesheet" href="assets/css/animations.css">
+    <!-- Preconnect / DNS-prefetch for image CDNs -->
+    <link rel="dns-prefetch" href="https://upload.wikimedia.org">
+    <link rel="dns-prefetch" href="https://thumb.wikimedia.org">
+    <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+    <link rel="preconnect" href="https://thumb.wikimedia.org" crossorigin>
+    <?php
+        // Preload all product images listed in images.json (matches rendered src).
+        $__imgFile = __DIR__ . '/../images.json';
+        if (is_file($__imgFile)) {
+            $__imgs = json_decode(file_get_contents($__imgFile), true);
+            if (is_array($__imgs)) {
+                $__seen = [];
+                echo "\n    <!-- Preload product images -->\n";
+                foreach ($__imgs as $__im) {
+                    $__u = isset($__im['image_url']) ? trim((string)$__im['image_url']) : '';
+                    if ($__u === '' || isset($__seen[$__u])) continue;
+                    $__seen[$__u] = true;
+                    echo '    <link rel="preload" as="image" href="' . htmlspecialchars($__u, ENT_QUOTES) . "\">\n";
+                }
+            }
+        }
+    ?>
 </head>
 <body>
     <!-- Navigation -->

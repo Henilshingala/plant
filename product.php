@@ -76,7 +76,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['add_to_cart'])) {
         <!-- Product Image -->
         <div class="col-md-4">
             <div class="product-image-container">
-                <img src="<?php echo htmlspecialchars(product_image($product['name'], null, $product['image'] ?? ''), ENT_QUOTES); ?>" 
+                <img src="<?php echo htmlspecialchars(product_image($product['name'], null, $product['image'] ?? ''), ENT_QUOTES); ?>" decoding="async" 
                      alt="<?php echo $product['name']; ?>" 
                      class="img-fluid product-detail-image">
             </div>
@@ -125,7 +125,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_POST['add_to_cart'])) {
                 <?php if ($related['id'] != $product['id']): ?>
                 <div class="col-md-3">
                     <div class="card product-card h-100">
-                        <img src="<?php echo htmlspecialchars(product_image($related['name'], null, $related['image'] ?? ''), ENT_QUOTES); ?>" 
+                        <img src="<?php echo htmlspecialchars(product_image($related['name'], null, $related['image'] ?? ''), ENT_QUOTES); ?>" decoding="async" 
                              class="card-img-top" 
                              alt="<?php echo $related['name']; ?>">
                         <div class="card-body">

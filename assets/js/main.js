@@ -269,3 +269,29 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 });
+
+/* ============================================================
+   Blur-up image loading: mark images .is-loaded when ready.
+   ============================================================ */
+(function () {
+    function markLoaded(img) {
+        if (img.classList.contains('is-loaded')) return;
+        img.classList.add('is-loaded');
+    }
+    function markError(img) {
+        img.classList.add('is-loaded', 'is-error');
+    }
+    function initImages() {
+        document.querySelectorAll('img').forEach(function (img) {
+            if (img.complete && img.naturalWidth > 0) { markLoaded(img); return; }
+            if (img.complete && img.naturalWidth === 0 && img.src) { markError(img); return; }
+            img.addEventListener('load', function () { markLoaded(img); }, { once: true });
+            img.addEventListener('error', function () { markError(img); }, { once: true });
+        });
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initImages);
+    } else {
+        initImages();
+    }
+})();

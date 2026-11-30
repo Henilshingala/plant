@@ -348,3 +348,57 @@ a:hover { color: var(--ps-green-1); }
 @media (prefers-reduced-motion: reduce) {
     * { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
 }
+
+
+/* ============================================================
+   Image loading UX: skeleton shimmer + blur-up
+   Blurred/placeholder first, smoothly unblur on load.
+   ============================================================ */
+@keyframes psShimmer {
+    0%   { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+img {
+    transition: filter 0.5s ease, transform 0.5s ease, opacity 0.5s ease;
+}
+
+/* skeleton shimmer + slight blur while not loaded */
+img:not(.is-loaded) {
+    background-color: #e2e8f0;
+    background-image: linear-gradient(90deg, #e2e8f0 0%, #f1f5f9 50%, #e2e8f0 100%);
+    background-size: 200% 100%;
+    background-repeat: no-repeat;
+    animation: psShimmer 1.3s linear infinite;
+    filter: blur(12px);
+    transform: scale(1.02);
+    opacity: 0.9;
+    clip-path: inset(0 round 12px);
+}
+
+/* unblur / reveal once loaded */
+img.is-loaded {
+    filter: blur(0);
+    transform: none;
+    opacity: 1;
+    animation: none;
+    background-image: none;
+}
+
+/* failed image */
+img.is-error { filter: none; opacity: 1; animation: none; }
+
+/* product/category skeleton container */
+.card-img-top.product-image:not(.is-loaded),
+.card-img-top:not(.is-loaded),
+.product-image:not(.is-loaded),
+.product-detail-image:not(.is-loaded) {
+    border-radius: var(--ps-radius-sm);
+    min-height: 1px;
+}
+
+/* reduced motion: no shimmer/blur transitions */
+@media (prefers-reduced-motion: reduce) {
+    img { transition: none !important; }
+    img:not(.is-loaded) { animation: none !important; filter: none !important; transform: none !important; opacity: 1 !important; }
+}
