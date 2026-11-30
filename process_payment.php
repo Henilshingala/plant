@@ -54,21 +54,20 @@ $order_id = $conn->insert_id;
 // Include header after all potential redirects
 require_once 'includes/header.php';
 ?>
-
 <div class="container">
     <div class="row justify-content-center">
-        <div class="col-md-6">
-            <div class="card">
-                <div class="card-header bg-success text-white">
-                    <h4 class="mb-0">Processing Payment</h4>
+        <div class="col-md-6 col-lg-5 reveal reveal--scale">
+            <div class="card form-card">
+                <div class="card-header bg-success text-white text-center" style="border-radius:var(--ps-radius) var(--ps-radius) 0 0;">
+                    <h4 class="mb-0"><i class="fas fa-lock me-1"></i> Processing Payment</h4>
                 </div>
-                <div class="card-body text-center">
+                <div class="card-body text-center p-4">
                     <div class="mb-4">
-                        <i class="fas fa-spinner fa-spin fa-3x text-success"></i>
+                        <span class="category-icon" style="width:72px;height:72px;font-size:1.8rem;margin:0 auto;background:var(--ps-grad-soft);color:var(--ps-green-3);"><i class="fas fa-spinner fa-spin"></i></span>
                     </div>
                     <h5>Please wait while we redirect you to Razorpay...</h5>
                     <p class="text-muted">If you are not redirected automatically, please click the button below.</p>
-                    <button class="btn btn-success" onclick="initiatePayment()">Proceed to Payment</button>
+                    <button class="btn btn-success btn-lg rounded-pill" onclick="initiatePayment()"><i class="fas fa-credit-card me-1"></i> Proceed to Payment</button>
                 </div>
             </div>
         </div>
@@ -87,8 +86,8 @@ require_once 'includes/header.php';
             "order_id": "<?php echo $order['id']; ?>",
             "handler": function (response) {
                 // Send payment details to verify_payment.php
-                window.location.href = "verify_payment.php?razorpay_payment_id=" + response.razorpay_payment_id + 
-                                     "&razorpay_order_id=" + response.razorpay_order_id + 
+                window.location.href = "verify_payment.php?razorpay_payment_id=" + response.razorpay_payment_id +
+                                     "&razorpay_order_id=" + response.razorpay_order_id +
                                      "&razorpay_signature=" + response.razorpay_signature;
             },
             "prefill": {
@@ -108,4 +107,4 @@ require_once 'includes/header.php';
     setTimeout(initiatePayment, 2000);
 </script>
 
-<?php require_once 'includes/footer.php'; ?> 
+<?php require_once 'includes/footer.php'; ?>
