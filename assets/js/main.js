@@ -295,3 +295,25 @@ document.addEventListener('DOMContentLoaded', function() {
         initImages();
     }
 })();
+
+/* ============================================================
+   Reveal-on-scroll for .reveal elements
+   ============================================================ */
+(function () {
+    function initReveal() {
+        var els = document.querySelectorAll('.reveal:not(.is-visible)');
+        if (!('IntersectionObserver' in window) || !els.length) {
+            els.forEach(function (el) { el.classList.add('is-visible'); });
+            return;
+        }
+        var io = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (e) {
+                if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+        els.forEach(function (el) { io.observe(el); });
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initReveal);
+    } else { initReveal(); }
+})();
